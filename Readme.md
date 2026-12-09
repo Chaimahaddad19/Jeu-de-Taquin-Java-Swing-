@@ -2,15 +2,6 @@
 
 Ce projet est une implémentation du célèbre jeu de puzzle (Taquin) en Java, utilisant une architecture **MVC** (Modèle-Vue-Contrôleur) et une interface graphique **Swing**.
 
-## 👥 Équipe et Répartition
- Partie du code / Responsabilités |
-[PuzzleModel(une partie) + AbsractModeleEcouteur+EcouteurModel+ModeleEcoutable  ] |
-[PuzzleModel(logique de déplacement, méthode mélanger), javadoc, fichier de compilation, Readme, Fichier Jar ] |
-[Controlleur] + Main + TestViewGraphique|
-[PuzzleModel, javadoc, fichier de compilation, Fichier Jar ] |
-[Controlleur] + Rapport +  main.java
-[VueGraphique(interface du jeux) + TestViewGraphique + Rapport + VueConsole + Readme ] |
-
 ## 🚀 Fonctionnalités
 * **Grille personnalisable** (4x4 par défaut).
 * **Mode Image** : Jouez avec des images découpées dynamiquement.

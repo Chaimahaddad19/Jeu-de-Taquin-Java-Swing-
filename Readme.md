@@ -1,6 +1,7 @@
 # 🧩 Projet Jeu de Puzzle (Taquin) - Java Swing
 
 Ce projet est une implémentation du célèbre jeu de puzzle (Taquin) en Java, utilisant une architecture **MVC** (Modèle-Vue-Contrôleur) et une interface graphique **Swing**.
+Le taquin est un jeu de puzzle : des pièces numérotées sont mélangées dans une grille avec une case vide, et il faut les faire glisser pour les remettre dans l'ordre. Cette version propose un mode chiffres et un mode image, où il faut reconstituer une photo découpée en morceaux Résolution d'un puzzle.
 
 ## 🚀 Fonctionnalités
 * **Grille personnalisable** (4x4 par défaut).
